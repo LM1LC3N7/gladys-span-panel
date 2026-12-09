@@ -128,6 +128,7 @@
   panel is refused (m7). Equivalent mutant: the stale check of
   `publishRelay` (a relay change is itself a message, so the panel is never
   silent then); kept as defence.
+- Logo (2026-12-09): permitted. Official logo from the header of https://www.span.io (inline SVG, unchanged, drawn in the current text colour, black); the terms of service (/terms-of-service) have no logo rule for third parties. Owner SPAN.io, Inc. read in the footer (©2026 SPAN.io, Inc.) and the terms.
 
 ## Next patch
 

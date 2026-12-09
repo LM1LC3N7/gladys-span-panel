@@ -78,3 +78,5 @@ SOFTWARE.
 The same MIT License text applies to SpanPanel/span (same copyright line) and,
 with its own copyright lines quoted above, to distribution-enclosure-simulator
 and MQTT.js.
+
+SPAN and its logo are trademarks of SPAN.io, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by SPAN.io, Inc.

@@ -144,3 +144,5 @@ L'intégration n'écrit dans `/data` que l'autorité de certification du tableau
 (publique), un sel aléatoire, l'état des gardes d'énergie et, tant que le
 broker refuse les identifiants (ou a fermé deux fois sans répondre), une
 empreinte salée de 8 bits de ceux-ci.
+
+SPAN et son logo sont des marques de SPAN.io, Inc. Cette intégration est non officielle, sans lien avec SPAN.io, Inc. ni approuvée par SPAN.io, Inc.

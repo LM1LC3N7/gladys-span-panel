@@ -39,3 +39,5 @@ Apache-2.0 (see `LICENSE`). Logic ported from
 [span-panel-api](https://github.com/SpanPanel/span-panel-api) (MIT), with
 [SpanPanel/span](https://github.com/SpanPanel/span) (MIT) as a reference; see
 `THIRD_PARTY_NOTICES.md`.
+
+SPAN and its logo are trademarks of SPAN.io, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by SPAN.io, Inc.

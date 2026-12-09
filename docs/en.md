@@ -129,3 +129,5 @@ integration writes to `/data` only the certificate authority of the panel
 (public), a random salt, the state of the energy guards, and, while the
 broker refuses the credentials (or closed twice without answering), an 8-bit
 salted fingerprint of them.
+
+SPAN and its logo are trademarks of SPAN.io, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by SPAN.io, Inc.
