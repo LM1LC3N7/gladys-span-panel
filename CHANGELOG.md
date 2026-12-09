@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-09
+
 ### Changed
 
 - Cover: the official logo of SPAN (with its trademark notice)
@@ -41,6 +43,7 @@ the notes of the version's GitHub Release.
 - Energy indexes per circuit and through the main lugs, guarded: a 0, a drop
   or an implausible jump is held until a two-click acceptance.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-span-panel/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-span-panel/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-span-panel/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-span-panel/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-span-panel/releases/tag/v0.1.1
